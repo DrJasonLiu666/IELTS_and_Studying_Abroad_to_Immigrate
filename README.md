@@ -11,7 +11,7 @@ https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases
 
 ## 3 Listening
 ### 3.1 Middle School
-
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.1_Middle_School
 
 ### 3.2 High School
 https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.2_High_School
@@ -26,6 +26,19 @@ https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases
 https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.5_VOA
 
 ### 3.6 IELTS
+#### 3.6.1 九分达人-听力
+
+
+#### 3.6.2 王陆系列
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.6.2_Class_WangLu
+
+#### 3.6.3 雅思听力备考
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.6.3_IELTS_Listening
+
+#### 3.6.4 雅思真题集听力音频
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.6.4_IELTS_Past_Exam_Questions_Listening_Radios
+
+#### 3.6.5 2023何琼听力
 
 
 ## 4 Writing
