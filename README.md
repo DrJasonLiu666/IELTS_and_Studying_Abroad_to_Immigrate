@@ -33,5 +33,8 @@ https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases
 ## 51 LiYang Crazy English
 https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/51_LiYang_Crazy_English
 
+## 52 Other Unclassified Materials
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/52_Other_Unclassified_Materials
+
 ## 100 IELTS Study Summary
 https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/100_IELTS_Study_Summary
