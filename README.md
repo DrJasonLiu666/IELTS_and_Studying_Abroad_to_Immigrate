@@ -20,3 +20,9 @@ https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases
 
 ## 6 Grammar
 https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/6_Grammar
+
+## 20 IELTS Official Documents
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/20_IELTS_Official_Documents
+
+## 30 IELTS考试经验总结
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/30_IELTS_Test_Experience
