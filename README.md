@@ -27,7 +27,7 @@ https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases
 
 ### 3.6 IELTS
 #### 3.6.1 九分达人-听力
-
+https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.6.1_Nine-Point_Master-Listening_Comprehension
 
 #### 3.6.2 王陆系列
 https://github.com/DrJasonLiu666/IELTS_and_Studying_Abroad_to_Immigrate/releases/tag/3.6.2_Class_WangLu
